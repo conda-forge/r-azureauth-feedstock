@@ -3,7 +3,7 @@
 
 package:
   name: r-azureauth
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 22eb65e907e455bb0bd5ddec6d4a3e43ba2a9acc04684973a752aa0a9326b776
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
